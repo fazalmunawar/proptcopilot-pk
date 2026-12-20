@@ -1,0 +1,8 @@
+[
+  {"id": "MC-A-001", "society": "Motorway City Lahore", "block": "Block A", "size_marla": 5, "price": 6500000, "notes": "کارنر نہیں / Near main boulevard", "installment": "25% down, 36 monthly"},
+  {"id": "MC-A-002", "society": "Motorway City Lahore", "block": "Block A", "size_marla": 10, "price": 12800000, "notes": "Park facing", "installment": "25% down, 36 monthly"},
+  {"id": "MC-B-001", "society": "Motorway City Lahore", "block": "Block B", "size_marla": 5, "price": 5900000, "notes": "Near mosque", "installment": "20% down, 48 monthly"},
+  {"id": "MC-B-002", "society": "Motorway City Lahore", "block": "Block B", "size_marla": 10, "price": 11500000, "notes": "Corner plot", "installment": "20% down, 48 monthly"},
+  {"id": "MC-C-001", "society": "Motorway City Lahore", "block": "Block C", "size_marla": 5, "price": 5200000, "notes": "Developing area, good for investment", "installment": "15% down, 60 monthly"},
+  {"id": "MC-C-002", "society": "Motorway City Lahore", "block": "Block C", "size_marla": 20, "price": 21500000, "notes": "1 kanal, wide road", "installment": "15% down, 60 monthly"}
+]
